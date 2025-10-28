@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Meu Currículo</title>
+ 
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Parkinsans:wght@300..800&display…');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+ 
+  body {
+    font-family: "Bebas Neue", sans-serif;
+    margin: 40px;
+    background-color: #f0f8ff;
+    color: #333;
+  }
+ 
+  header, footer {
+    text-align: center;
+    background-color: #0078d7;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+  }
+ 
+  h1 {
+    margin: 0;
+  }
+ 
+  button {
+    font-family: "Bebas Neue", sans-serif;
+    background-color: #1b007e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+  }
+ 
+  button:hover {
+    background-color: #005fa3;
+  }
+ 
+  section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 700px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+ 
+  h2 {
+    color: #0078d7;
+    border-bottom: 2px solid #0078d7;
+    padding-bottom: 5px;
+  }
+ 
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+ 
+  li {
+    margin-bottom: 8px;
+  }
+ 
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #ffffff;
+  }
+</style>
+</head>
+ 
+<body>
+  <!-- CABEÇALHO -->
+  <header>
+    <h1>Gabriel Gonçalves da Paixão Lima</h1>
+    <p>Auxiliar de Programação</p>
+    <p>📧 gabriel.gplima1@gmail.com | 📞 (11) 95454-4545</p>
+    <button id="btnSalvar">Salvar / Imprimir PDF</button>
+  </header>
+ 
+  <!-- SEÇÃO SOBRE -->
+  <section>
+    <h2>Sobre Mim</h2>
+    <p>Olá, meu nome é Gabriel, tenho 17 anos e atualmente estudo no Senac Nações Unidas no curso técnico de informática integrado.
+       Sou uma pessoa proativa, com boa comunicação e vontade de aprender. Busco minha primeira oportunidade profissional para aplicar o que aprendi e
+       adquirir novas experiências no ambiente de trabalho.</p>
+  </section>
+ 
+  <!-- SEÇÃO EXPERIÊNCIA -->
+  <section>
+    <h2>Experiência Profissional</h2>
+    <ul>
+      <li><strong>ANNABELLA BRINDES</strong>- Auxiliar de Produção (2023 - Atualmente)<br>
+      Manuseio de máquinas.<br>Trabalho em equipe.<br>Respeitoso com prazos e horários.</li>
+    </ul>
+  </section>
+ 
+  <!-- SEÇÃO FORMAÇÃO -->
+  <section>
+    <h2>Formação Acadêmica</h2>
+    <ul>
+      <li><strong>Senac Nações Unidas</strong> - Tecnologia da Informação (2025)</li>
+      <li><strong>WIZARD</strong> - Inglês (2027)</li>
+    </ul>
+  </section>
+ 
+  <!-- SEÇÃO HABILIDADES -->
+  <section>
+    <h2>Habilidades</h2>
+    <ul>
+      <li>Comunicação</li>
+      <li>Trabalho em equipe</li>
+      <li>Pacote Office / Redes</li>
+      <li>HTML, CSS e JavaScript</li>
+    </ul>
+  </section>
+ 
+  <footer>
+    <p>@2025 - Gabriel | Currículo feito em HTML + JS + CSS</p>
+  </footer>
+ 
+  <script>
+    // Função para salvar automaticamente o currículo em PDF
+    document.getElementById
+    ('btnSalvar').addEventListener('click', () =>
+    {
+   
+      const conteudo = document.body.innerHTML;
+      const blob = new Blob([conteudo],
+     
+      { type: 'application/pdf' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = 'Curriculo_Gabriel.pdf';
+      link.click();
+      URL.revokeObjectURL(link.href);
+    }
+);
+  </script>
+</body>
+</html>
